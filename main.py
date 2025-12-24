@@ -13,3 +13,7 @@ def main():
 @app.get("/one")
 def steop_one():
     return{"step":"one"}
+
+@app.get("/two")
+def steop_two():
+    return{"step":"two"}
