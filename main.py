@@ -17,3 +17,7 @@ def steop_one():
 @app.get("/two")
 def steop_two():
     return{"step":"two"}
+
+@app.get("/three")
+def steop_three():
+    return{"step":"three"}
